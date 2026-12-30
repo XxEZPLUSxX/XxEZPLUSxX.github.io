@@ -14,7 +14,7 @@ layout: default
     <div class="hero-links">
       <a href="{{ '/about/' | relative_url }}">了解更多 →</a>
       {% if site.github %}<a href="{{ site.github }}" target="_blank" rel="noopener">GitHub ↗</a>{% endif %}
-      {% if site.email %}<a href="mailto:{{ site.email }}">联系我</a>{% endif %}
+      {% if site.email and site.email != '' %}<a href="mailto:{{ site.email }}">联系我</a>{% endif %}
     </div>
   </div>
 </section>
