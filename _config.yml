@@ -7,9 +7,9 @@ author:
   # 头像可填 GitHub 头像或任意图片链接，留空则显示名字首字母
   avatar: "https://avatars.githubusercontent.com/XxEZPLUSxX"
 
-# GitHub Pages 站点地址（不要改动，除非改了仓库名或用户名）
+# GitHub Pages 站点地址（根域名仓库 XxEZPLUSxX.github.io，baseurl 留空）
 url: "https://xxezplusxx.github.io"
-baseurl: "/EZPLUS-s-homepage"
+baseurl: ""
 
 # 社交链接（留空即不显示）
 github: "https://github.com/XxEZPLUSxX"
