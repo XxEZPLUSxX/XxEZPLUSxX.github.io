@@ -13,7 +13,7 @@ baseurl: "/EZPLUS-s-homepage"
 
 # 社交链接（留空即不显示）
 github: "https://github.com/XxEZPLUSxX"
-email: ""
+# email: "you@example.com"   # 填上后会显示在首页和关于页
 
 timezone: Asia/Shanghai
 markdown: kramdown
