@@ -1,0 +1,59 @@
+---
+layout: default
+---
+
+<section class="hero">
+  {% if site.author.avatar %}
+  <img class="hero-avatar" src="{{ site.author.avatar }}" alt="{{ site.author.name }}" width="72" height="72" loading="lazy">
+  {% else %}
+  <div class="hero-avatar hero-avatar-fallback" aria-hidden="true">{{ site.author.name | slice: 0, 1 | upcase }}</div>
+  {% endif %}
+  <div class="hero-text">
+    <h1>你好，我是 {{ site.author.name }}</h1>
+    <p>{{ site.author.bio }}</p>
+    <div class="hero-links">
+      <a href="{{ '/about/' | relative_url }}">了解更多 →</a>
+      {% if site.github %}<a href="{{ site.github }}" target="_blank" rel="noopener">GitHub ↗</a>{% endif %}
+      {% if site.email %}<a href="mailto:{{ site.email }}">联系我</a>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="posts-section">
+  <div class="section-heading">
+    <h2>文章</h2>
+    <span class="post-count">共 {{ site.posts.size }} 篇</span>
+  </div>
+
+  {% assign tags = site.tags | sort %}
+  {% if tags.size > 0 %}
+  <div class="tag-filter" id="tag-filter" role="group" aria-label="按标签筛选">
+    <button type="button" class="tag-btn active" data-tag="">全部</button>
+    {% for tag in tags %}
+    <button type="button" class="tag-btn" data-tag="{{ tag[0] | escape }}">{{ tag[0] }} <span>{{ tag[1].size }}</span></button>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="post-list" id="post-list">
+    {% for post in site.posts %}
+    <article class="post-item" data-tags="{{ post.tags | join: ',' | escape }}">
+      <div class="post-meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+        {% if post.tags.size > 0 %}
+        <span class="meta-dot" aria-hidden="true">·</span>
+        <span class="meta-tags">{{ post.tags | join: ' / ' }}</span>
+        {% endif %}
+      </div>
+      <h3 class="post-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% if post.excerpt %}
+      <p class="post-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 160 }}</p>
+      {% endif %}
+      <a class="post-more" href="{{ post.url | relative_url }}">阅读全文 →</a>
+    </article>
+    {% else %}
+    <p class="empty-state">还没有文章。在 <code>_posts/</code> 目录下新建一篇 Markdown 即可出现在这里。</p>
+    {% endfor %}
+  </div>
+  <p class="empty-state filter-empty" id="filter-empty" hidden>这个标签下暂时没有文章。</p>
+</section>
