@@ -2,8 +2,8 @@
 
 个人博客，基于 **GitHub Pages + Jekyll**，无需安装任何依赖，也不需要手动维护文章列表：只要往 `_posts/` 里放 Markdown 文件，首页就会自动显示。
 
-- 线上地址：https://xxezplusxx.github.io/EZPLUS-s-homepage/
-- 仓库地址：https://github.com/XxEZPLUSxX/EZPLUS-s-homepage
+- 线上地址：https://xxezplusxx.github.io/
+- 仓库地址：https://github.com/XxEZPLUSxX/XxEZPLUSxX.github.io
 
 ## 目录结构
 
