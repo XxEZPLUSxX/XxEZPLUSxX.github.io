@@ -1,0 +1,28 @@
+# 站点基本设置
+title: EZPLUS's Home
+description: 个人博客 · 记录技术、想法与生活
+author:
+  name: EZPLUS
+  bio: "你好，我是 EZPLUS。欢迎来到我的小站，这里用来记录学习笔记、项目折腾和一些生活碎片。"
+  # 头像可填 GitHub 头像或任意图片链接，留空则显示名字首字母
+  avatar: "https://avatars.githubusercontent.com/XxEZPLUSxX"
+
+# GitHub Pages 站点地址（不要改动，除非改了仓库名或用户名）
+url: "https://xxezplusx.github.io"
+baseurl: "/EZPLUS-s-homepage"
+
+# 社交链接（留空即不显示）
+github: "https://github.com/XxEZPLUSxX"
+email: ""
+
+timezone: Asia/Shanghai
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  syntax_highlighter: rouge
+permalink: /posts/:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - Gemfile
