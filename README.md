@@ -2,7 +2,7 @@
 
 个人博客，基于 **GitHub Pages + Jekyll**，无需安装任何依赖，也不需要手动维护文章列表：只要往 `_posts/` 里放 Markdown 文件，首页就会自动显示。
 
-- 线上地址：https://xxezplusx.github.io/EZPLUS-s-homepage/
+- 线上地址：https://xxezplusxx.github.io/EZPLUS-s-homepage/
 - 仓库地址：https://github.com/XxEZPLUSxX/EZPLUS-s-homepage
 
 ## 目录结构
@@ -73,4 +73,4 @@ python deploy.py
 
 ## 自定义域名（可选）
 
-如果需要自己的域名，在仓库根目录新建 `CNAME` 文件写入域名，并在域名服务商添加指向 `xxezplusx.github.io` 的 CNAME 记录，然后在 Settings → Pages 填入域名并勾选 Enforce HTTPS。
+如果需要自己的域名，在仓库根目录新建 `CNAME` 文件写入域名，并在域名服务商添加指向 `xxezplusxx.github.io` 的 CNAME 记录，然后在 Settings → Pages 填入域名并勾选 Enforce HTTPS。
