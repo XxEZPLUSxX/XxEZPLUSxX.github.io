@@ -118,7 +118,7 @@ def main():
     for rel, full in files:
         upload_file(rel, full, token, "Update blog: {}".format(rel))
     setup_pages(token)
-    print("\n完成！站点地址：https://xxezplusx.github.io/{}/".format(REPO))
+    print("\n完成！站点地址：https://xxezplusxx.github.io/{}/".format(REPO))
     print("若页面尚未更新，请等待约 1 分钟（首次部署可能需要几分钟）。")
 
 
